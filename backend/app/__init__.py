@@ -1,0 +1,2 @@
+"""AdNova FastAPI backend."""
+

@@ -1,0 +1,457 @@
+[
+  {
+    "alert_id": "ALT-780F2AE2",
+    "material_id": "M003",
+    "material_name": "限时礼包口播-版本C",
+    "risk_status": "waste_risk",
+    "risk_level": "critical",
+    "title": "限时礼包口播-版本C 出现空耗风险",
+    "summary": "近几天仍有消耗和点击，但转化极低或连续 0 转化，存在明显空耗。",
+    "evidence": {
+      "last_7d_cost": 2498.14,
+      "last_7d_impressions": 242154,
+      "last_7d_clicks": 4946,
+      "last_7d_conversions": 2,
+      "last_7d_ctr": 0.0204,
+      "last_7d_cvr": 0.0004,
+      "last_7d_cpa": 1249.07,
+      "baseline_ctr": 0.0197,
+      "baseline_cvr": 0.0059,
+      "baseline_cpa": 104.48,
+      "ctr_drop": -0.0355,
+      "cvr_drop": 0.9322,
+      "cpa_lift": 10.9551,
+      "active_days": 30,
+      "baseline_period": {
+        "start_date": "2026-05-16",
+        "end_date": "2026-05-22",
+        "days": 7
+      },
+      "recent_period": {
+        "start_date": "2026-06-08",
+        "end_date": "2026-06-14",
+        "days": 7
+      },
+      "baseline_metrics": {
+        "cost": 3029.97,
+        "impressions": 249184,
+        "clicks": 4899,
+        "conversions": 29,
+        "ctr": 0.0197,
+        "cvr": 0.0059,
+        "cpa": 104.48,
+        "avg_daily_cost": 432.85
+      },
+      "recent_metrics": {
+        "cost": 2498.14,
+        "impressions": 242154,
+        "clicks": 4946,
+        "conversions": 2,
+        "ctr": 0.0204,
+        "cvr": 0.0004,
+        "cpa": 1249.07,
+        "avg_daily_cost": 356.88
+      },
+      "change_rates": {
+        "ctr_change": 0.0355,
+        "cvr_change": -0.9322,
+        "cpa_change": 10.9551,
+        "ctr_drop": -0.0355,
+        "cvr_drop": 0.9322,
+        "cpa_lift": 10.9551
+      },
+      "decay_start_date": "2026-05-26",
+      "alert_trigger_date": "2026-05-31",
+      "trend_summary": "限时礼包口播-版本C 近 30 天表现对比稳定期：CTR 从 2.0%到 2.0%，CVR 从 0.6%到 0.0%，CPA 从 104 元到 1249 元；CTR 变化 3.5%，CVR 变化 -93.2%，CPA 变化 1095.5%。衰退信号最早出现在 2026-05-26，系统在 2026-05-31 触发预警。"
+    },
+    "suggestion": "建议暂停扩量并人工确认是否降预算、降出价或暂停素材。",
+    "recommended_actions": [
+      {
+        "type": "lower_budget",
+        "label": "建议降预算 30%",
+        "risk": "high"
+      },
+      {
+        "type": "pause_material",
+        "label": "人工确认后暂停素材",
+        "risk": "high"
+      },
+      {
+        "type": "check_tracking",
+        "label": "检查转化回传",
+        "risk": "low"
+      }
+    ],
+    "notification_channels": [
+      "in_app",
+      "email_mock",
+      "webhook_mock"
+    ],
+    "status": "unread",
+    "created_at": "2026-06-14T17:29:37.914691Z"
+  },
+  {
+    "alert_id": "ALT-DF70AF90",
+    "material_id": "M001",
+    "material_name": "传奇福利开场-版本A",
+    "risk_status": "severe_decay",
+    "risk_level": "high",
+    "title": "传奇福利开场-版本A 出现严重衰退",
+    "summary": "CTR 和 CVR 同时下滑，CPA 大幅高于基线，素材吸引力和转化效率均在恶化。",
+    "evidence": {
+      "last_7d_cost": 3225.7,
+      "last_7d_impressions": 277092,
+      "last_7d_clicks": 4054,
+      "last_7d_conversions": 15,
+      "last_7d_ctr": 0.0146,
+      "last_7d_cvr": 0.0037,
+      "last_7d_cpa": 215.05,
+      "baseline_ctr": 0.0205,
+      "baseline_cvr": 0.0068,
+      "baseline_cpa": 76.74,
+      "ctr_drop": 0.2878,
+      "cvr_drop": 0.4559,
+      "cpa_lift": 1.8023,
+      "active_days": 30,
+      "baseline_period": {
+        "start_date": "2026-05-16",
+        "end_date": "2026-05-22",
+        "days": 7
+      },
+      "recent_period": {
+        "start_date": "2026-06-08",
+        "end_date": "2026-06-14",
+        "days": 7
+      },
+      "baseline_metrics": {
+        "cost": 3530.0,
+        "impressions": 331000,
+        "clicks": 6786,
+        "conversions": 46,
+        "ctr": 0.0205,
+        "cvr": 0.0068,
+        "cpa": 76.74,
+        "avg_daily_cost": 504.29
+      },
+      "recent_metrics": {
+        "cost": 3225.7,
+        "impressions": 277092,
+        "clicks": 4054,
+        "conversions": 15,
+        "ctr": 0.0146,
+        "cvr": 0.0037,
+        "cpa": 215.05,
+        "avg_daily_cost": 460.81
+      },
+      "change_rates": {
+        "ctr_change": -0.2878,
+        "cvr_change": -0.4559,
+        "cpa_change": 1.8023,
+        "ctr_drop": 0.2878,
+        "cvr_drop": 0.4559,
+        "cpa_lift": 1.8023
+      },
+      "decay_start_date": "2026-05-16",
+      "alert_trigger_date": "2026-06-07",
+      "trend_summary": "传奇福利开场-版本A 近 30 天表现对比稳定期：CTR 从 2.1%到 1.5%，CVR 从 0.7%到 0.4%，CPA 从 77 元到 215 元；CTR 变化 -28.8%，CVR 变化 -45.6%，CPA 变化 180.2%。衰退信号最早出现在 2026-05-16，系统在 2026-06-07 触发预警。"
+    },
+    "suggestion": "建议优先人工确认降预算或暂停，并发起新素材/新开场 A/B 测试。",
+    "recommended_actions": [
+      {
+        "type": "start_ab_test",
+        "label": "发起新开场 A/B 测试",
+        "risk": "medium"
+      },
+      {
+        "type": "lower_budget",
+        "label": "建议降预算 20%",
+        "risk": "high"
+      },
+      {
+        "type": "replace_material",
+        "label": "替换为候选素材",
+        "risk": "high"
+      }
+    ],
+    "notification_channels": [
+      "in_app",
+      "email_mock",
+      "webhook_mock"
+    ],
+    "status": "unread",
+    "created_at": "2026-06-14T17:29:37.914760Z"
+  },
+  {
+    "alert_id": "ALT-06E446B2",
+    "material_id": "M004",
+    "material_name": "剧情反转开场-版本D",
+    "risk_status": "conversion_anomaly",
+    "risk_level": "high",
+    "title": "剧情反转开场-版本D 出现转化链路异常",
+    "summary": "CTR 未明显变差，但 CVR 下滑、CPA 上升，问题更可能出在点击质量、落地页或转化回传。",
+    "evidence": {
+      "last_7d_cost": 4059.84,
+      "last_7d_impressions": 357680,
+      "last_7d_clicks": 8502,
+      "last_7d_conversions": 34,
+      "last_7d_ctr": 0.0238,
+      "last_7d_cvr": 0.004,
+      "last_7d_cpa": 119.41,
+      "baseline_ctr": 0.0236,
+      "baseline_cvr": 0.0093,
+      "baseline_cpa": 50.21,
+      "ctr_drop": -0.0085,
+      "cvr_drop": 0.5699,
+      "cpa_lift": 1.3782,
+      "active_days": 30,
+      "baseline_period": {
+        "start_date": "2026-05-16",
+        "end_date": "2026-05-22",
+        "days": 7
+      },
+      "recent_period": {
+        "start_date": "2026-06-08",
+        "end_date": "2026-06-14",
+        "days": 7
+      },
+      "baseline_metrics": {
+        "cost": 3765.83,
+        "impressions": 343664,
+        "clicks": 8101,
+        "conversions": 75,
+        "ctr": 0.0236,
+        "cvr": 0.0093,
+        "cpa": 50.21,
+        "avg_daily_cost": 537.98
+      },
+      "recent_metrics": {
+        "cost": 4059.84,
+        "impressions": 357680,
+        "clicks": 8502,
+        "conversions": 34,
+        "ctr": 0.0238,
+        "cvr": 0.004,
+        "cpa": 119.41,
+        "avg_daily_cost": 579.98
+      },
+      "change_rates": {
+        "ctr_change": 0.0085,
+        "cvr_change": -0.5699,
+        "cpa_change": 1.3782,
+        "ctr_drop": -0.0085,
+        "cvr_drop": 0.5699,
+        "cpa_lift": 1.3782
+      },
+      "decay_start_date": "2026-05-17",
+      "alert_trigger_date": "2026-06-03",
+      "trend_summary": "剧情反转开场-版本D 近 30 天表现对比稳定期：CTR 从 2.4%到 2.4%，CVR 从 0.9%到 0.4%，CPA 从 50 元到 119 元；CTR 变化 0.9%，CVR 变化 -57.0%，CPA 变化 137.8%。衰退信号最早出现在 2026-05-17，系统在 2026-06-03 触发预警。"
+    },
+    "suggestion": "建议先检查落地页、转化回传、人群分层和流量来源，再决定是否处理素材。",
+    "recommended_actions": [
+      {
+        "type": "check_landing_page",
+        "label": "检查落地页",
+        "risk": "low"
+      },
+      {
+        "type": "check_tracking",
+        "label": "检查转化回传",
+        "risk": "low"
+      },
+      {
+        "type": "adjust_audience",
+        "label": "调整人群定向",
+        "risk": "medium"
+      }
+    ],
+    "notification_channels": [
+      "in_app",
+      "email_mock",
+      "webhook_mock"
+    ],
+    "status": "unread",
+    "created_at": "2026-06-14T17:29:37.914777Z"
+  },
+  {
+    "alert_id": "ALT-142E30D9",
+    "material_id": "M007",
+    "material_name": "老素材复投-版本G",
+    "risk_status": "severe_decay",
+    "risk_level": "high",
+    "title": "老素材复投-版本G 出现严重衰退",
+    "summary": "CTR 和 CVR 同时下滑，CPA 大幅高于基线，素材吸引力和转化效率均在恶化。",
+    "evidence": {
+      "last_7d_cost": 4150.7,
+      "last_7d_impressions": 296302,
+      "last_7d_clicks": 4230,
+      "last_7d_conversions": 18,
+      "last_7d_ctr": 0.0143,
+      "last_7d_cvr": 0.0043,
+      "last_7d_cpa": 230.59,
+      "baseline_ctr": 0.025,
+      "baseline_cvr": 0.0102,
+      "baseline_cpa": 40.03,
+      "ctr_drop": 0.428,
+      "cvr_drop": 0.5784,
+      "cpa_lift": 4.7604,
+      "active_days": 30,
+      "baseline_period": {
+        "start_date": "2026-05-16",
+        "end_date": "2026-05-22",
+        "days": 7
+      },
+      "recent_period": {
+        "start_date": "2026-06-08",
+        "end_date": "2026-06-14",
+        "days": 7
+      },
+      "baseline_metrics": {
+        "cost": 3802.63,
+        "impressions": 373819,
+        "clicks": 9358,
+        "conversions": 95,
+        "ctr": 0.025,
+        "cvr": 0.0102,
+        "cpa": 40.03,
+        "avg_daily_cost": 543.23
+      },
+      "recent_metrics": {
+        "cost": 4150.7,
+        "impressions": 296302,
+        "clicks": 4230,
+        "conversions": 18,
+        "ctr": 0.0143,
+        "cvr": 0.0043,
+        "cpa": 230.59,
+        "avg_daily_cost": 592.96
+      },
+      "change_rates": {
+        "ctr_change": -0.428,
+        "cvr_change": -0.5784,
+        "cpa_change": 4.7604,
+        "ctr_drop": 0.428,
+        "cvr_drop": 0.5784,
+        "cpa_lift": 4.7604
+      },
+      "decay_start_date": "2026-05-17",
+      "alert_trigger_date": "2026-06-05",
+      "trend_summary": "老素材复投-版本G 近 30 天表现对比稳定期：CTR 从 2.5%到 1.4%，CVR 从 1.0%到 0.4%，CPA 从 40 元到 231 元；CTR 变化 -42.8%，CVR 变化 -57.8%，CPA 变化 476.0%。衰退信号最早出现在 2026-05-17，系统在 2026-06-05 触发预警。"
+    },
+    "suggestion": "建议优先人工确认降预算或暂停，并发起新素材/新开场 A/B 测试。",
+    "recommended_actions": [
+      {
+        "type": "start_ab_test",
+        "label": "发起新开场 A/B 测试",
+        "risk": "medium"
+      },
+      {
+        "type": "lower_budget",
+        "label": "建议降预算 20%",
+        "risk": "high"
+      },
+      {
+        "type": "replace_material",
+        "label": "替换为候选素材",
+        "risk": "high"
+      }
+    ],
+    "notification_channels": [
+      "in_app",
+      "email_mock",
+      "webhook_mock"
+    ],
+    "status": "unread",
+    "created_at": "2026-06-14T17:29:37.914789Z"
+  },
+  {
+    "alert_id": "ALT-98C7C766",
+    "material_id": "M009",
+    "material_name": "夸张福利标题-版本I",
+    "risk_status": "conversion_anomaly",
+    "risk_level": "high",
+    "title": "夸张福利标题-版本I 出现转化链路异常",
+    "summary": "CTR 偏高但 CVR 极低、CPA 偏高，存在点击质量差或承诺与落地页不匹配的问题。",
+    "evidence": {
+      "last_7d_cost": 4433.91,
+      "last_7d_impressions": 346850,
+      "last_7d_clicks": 11761,
+      "last_7d_conversions": 32,
+      "last_7d_ctr": 0.0339,
+      "last_7d_cvr": 0.0027,
+      "last_7d_cpa": 138.56,
+      "baseline_ctr": 0.0337,
+      "baseline_cvr": 0.0029,
+      "baseline_cpa": 125.34,
+      "ctr_drop": -0.0059,
+      "cvr_drop": 0.069,
+      "cpa_lift": 0.1055,
+      "active_days": 30,
+      "baseline_period": {
+        "start_date": "2026-05-16",
+        "end_date": "2026-05-22",
+        "days": 7
+      },
+      "recent_period": {
+        "start_date": "2026-06-08",
+        "end_date": "2026-06-14",
+        "days": 7
+      },
+      "baseline_metrics": {
+        "cost": 4387.05,
+        "impressions": 361769,
+        "clicks": 12180,
+        "conversions": 35,
+        "ctr": 0.0337,
+        "cvr": 0.0029,
+        "cpa": 125.34,
+        "avg_daily_cost": 626.72
+      },
+      "recent_metrics": {
+        "cost": 4433.91,
+        "impressions": 346850,
+        "clicks": 11761,
+        "conversions": 32,
+        "ctr": 0.0339,
+        "cvr": 0.0027,
+        "cpa": 138.56,
+        "avg_daily_cost": 633.42
+      },
+      "change_rates": {
+        "ctr_change": 0.0059,
+        "cvr_change": -0.069,
+        "cpa_change": 0.1055,
+        "ctr_drop": -0.0059,
+        "cvr_drop": 0.069,
+        "cpa_lift": 0.1055
+      },
+      "decay_start_date": "2026-05-16",
+      "alert_trigger_date": "2026-05-23",
+      "trend_summary": "夸张福利标题-版本I 近 30 天表现对比稳定期：CTR 从 3.4%到 3.4%，CVR 从 0.3%到 0.3%，CPA 从 125 元到 139 元；CTR 变化 0.6%，CVR 变化 -6.9%，CPA 变化 10.5%。衰退信号最早出现在 2026-05-16，系统在 2026-05-23 触发预警。"
+    },
+    "suggestion": "建议检查标题/福利承诺是否过度吸引低意向点击，并拆分流量来源验证转化质量。",
+    "recommended_actions": [
+      {
+        "type": "check_landing_page",
+        "label": "检查落地页",
+        "risk": "low"
+      },
+      {
+        "type": "check_tracking",
+        "label": "检查转化回传",
+        "risk": "low"
+      },
+      {
+        "type": "adjust_audience",
+        "label": "调整人群定向",
+        "risk": "medium"
+      }
+    ],
+    "notification_channels": [
+      "in_app",
+      "email_mock",
+      "webhook_mock"
+    ],
+    "status": "unread",
+    "created_at": "2026-06-14T17:29:37.914801Z"
+  }
+]
