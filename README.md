@@ -23,6 +23,16 @@ AdNova 是面向广告优化师的 AI 投放治理工作台，不只是数据看
 前端：React、TypeScript、Vite、Tailwind CSS、React Router、Recharts、lucide-react  
 数据：本地 JSON 文件，第一版不依赖数据库
 
+## 项目文档
+
+- [产品设计说明](./docs/product-design.md)
+- [API 设计说明](./docs/api-design.md)
+- [通知与动作确认设计](./docs/notification-design.md)
+- [模拟数据设计](./docs/data-generation.md)
+- [公开模拟数据说明](./docs/data/README.md)
+- [演示脚本](./docs/demo-script.md)
+- [验收清单](./docs/validation-checklist.md)
+
 ## 启动方式
 
 后端：
